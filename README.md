@@ -1,2 +1,2 @@
-# relatorios_trafego_pago
-Relatórios mensais de todos os clientes
+# relatorios
+Repositório para relatórios diversos
